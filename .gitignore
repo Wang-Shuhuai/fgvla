@@ -1,0 +1,62 @@
+# Python cache and local environment
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.env
+.env*
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Training/evaluation outputs
+outputs/
+output/
+results/
+result/
+checkpoint/
+checkpoints/
+logs/
+runs/
+wandb/
+tensorboard/
+*.log
+*.out
+*.err
+
+# Generated/preprocessed data
+prepared_data/
+prepared_data_*/
+tmp/
+temp/
+*.tmp
+
+# Large artifacts
+*.ckpt
+*.pt
+*.pth
+*.pth.tar
+*.bin
+*.pdparams
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Keep lightweight source/config files in data if needed, but ignore local weight blobs.
+data/*.pth
+data/*.pt
+data/*.ckpt
+data/*.bin
